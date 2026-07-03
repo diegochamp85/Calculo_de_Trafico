@@ -1,0 +1,123 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  font-family: Inter, "Segoe UI", system-ui, sans-serif;
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex h-10 items-center justify-center gap-2 rounded-md bg-lane px-4 text-sm font-semibold text-white shadow-sm transition hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-lane focus:ring-offset-2 dark:focus:ring-offset-slate-950;
+  }
+
+  .btn-secondary {
+    @apply inline-flex h-10 items-center justify-center gap-2 rounded-md border border-slate-300 bg-white px-4 text-sm font-semibold text-slate-700 shadow-sm transition hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-lane focus:ring-offset-2 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:hover:bg-slate-800 dark:focus:ring-offset-slate-950;
+  }
+
+  .icon-btn {
+    @apply grid h-9 w-9 place-items-center rounded-md border border-slate-300 bg-white text-slate-600 transition hover:bg-red-50 hover:text-red-600 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-red-950;
+  }
+
+  .panel {
+    @apply rounded-lg border border-slate-200 bg-white p-4 shadow-sm dark:border-slate-800 dark:bg-slate-900;
+  }
+
+  .panel-title {
+    @apply mb-4 flex flex-wrap items-center gap-3;
+  }
+
+  .panel-title h2 {
+    @apply text-lg font-semibold text-ink dark:text-white;
+  }
+
+  .panel-title p {
+    @apply text-sm text-steel dark:text-slate-400;
+  }
+
+  .field {
+    @apply flex flex-col gap-1 text-sm font-medium text-slate-700 dark:text-slate-200;
+  }
+
+  .field input,
+  .field select {
+    @apply h-10 rounded-md border border-slate-300 bg-white px-3 text-sm text-ink outline-none transition focus:border-lane focus:ring-2 focus:ring-blue-100 dark:border-slate-700 dark:bg-slate-950 dark:text-white dark:focus:ring-blue-950;
+  }
+
+  .data-table {
+    @apply w-full border-collapse text-left text-sm;
+  }
+
+  .data-table th {
+    @apply whitespace-nowrap border-b border-slate-200 bg-slate-50 px-3 py-3 text-xs font-semibold uppercase text-steel dark:border-slate-800 dark:bg-slate-950 dark:text-slate-300;
+  }
+
+  .data-table td {
+    @apply border-b border-slate-100 px-3 py-2 align-middle dark:border-slate-800;
+  }
+
+  .data-table tfoot td {
+    @apply bg-slate-50 font-semibold text-ink dark:bg-slate-950 dark:text-white;
+  }
+
+  .table-input {
+    @apply h-9 w-full min-w-20 rounded-md border border-slate-300 bg-white px-2 text-sm text-ink outline-none focus:border-lane focus:ring-2 focus:ring-blue-100 disabled:bg-slate-100 disabled:text-slate-500 dark:border-slate-700 dark:bg-slate-950 dark:text-white dark:disabled:bg-slate-800;
+  }
+
+  .axle-card {
+    @apply flex min-h-28 flex-col items-center justify-center rounded-lg border border-slate-200 bg-slate-50 p-4 text-center font-semibold text-ink dark:border-slate-800 dark:bg-slate-950 dark:text-white;
+  }
+
+  .axle-card span {
+    @apply mt-2 text-sm font-normal text-steel dark:text-slate-400;
+  }
+
+  .report-label {
+    @apply mb-1 block text-xs font-semibold uppercase text-steel dark:text-slate-400;
+  }
+
+  .report-box {
+    @apply rounded-lg border border-slate-200 bg-white p-5 text-sm leading-relaxed text-slate-700 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200;
+  }
+
+  .report-box h3 {
+    @apply mb-3 text-base font-semibold text-ink dark:text-white;
+  }
+
+  .report-box p {
+    @apply mb-2 last:mb-0;
+  }
+
+  .report-box dt {
+    @apply text-xs font-semibold uppercase text-steel dark:text-slate-400;
+  }
+
+  .report-box dd {
+    @apply mt-1 font-semibold text-ink dark:text-white;
+  }
+
+  .report-table {
+    @apply w-full min-w-[980px] border-separate border-spacing-0 overflow-hidden rounded-md border border-slate-200 bg-white text-left text-sm dark:border-slate-700 dark:bg-white;
+  }
+
+  .report-table th {
+    @apply whitespace-nowrap bg-lane px-3 py-3 text-xs font-semibold uppercase text-white;
+  }
+
+  .report-table td {
+    @apply border-b border-slate-200 px-3 py-3 align-middle text-slate-800;
+  }
+
+  .report-table tbody tr:nth-child(even) td {
+    @apply bg-slate-50;
+  }
+
+  .report-table tbody tr:last-child td {
+    @apply border-b-0;
+  }
+}
